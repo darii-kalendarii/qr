@@ -1,9 +1,122 @@
+
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta http-equiv="refresh" content="0; URL='https://github.com/darii-kalendarii/qr/blob/main/a.png?raw=true'" />
-  </head>
-  <body>
-    <p>Redirecting...</p>
-  </body>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Darii — твоя инструкция</title>
+
+  <meta name="theme-color" content="#c02bdc">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ff5ecd, #9b00ff);
+      font-family: system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .content {
+      width: 100%;
+      max-width: 360px;
+      animation: appear 0.7s ease;
+    }
+
+    .logo {
+      font-size: 46px;
+      font-weight: 800;
+      letter-spacing: -2px;
+      margin-bottom: 12px;
+    }
+
+    .message {
+      font-size: 17px;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+
+    .loader {
+      width: 38px;
+      height: 38px;
+      margin: 0 auto;
+      border: 3px solid rgba(255,255,255,0.3);
+      border-top-color: white;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    .footer {
+      font-size: 13px;
+      opacity: 0.8;
+      margin-top: 30px;
+    }
+
+    .manual {
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .manual a {
+      color: white;
+      font-weight: 600;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+
+  <script>
+    setTimeout(function() {
+      window.location.replace("ins.html");
+    }, 400);
+  </script>
+</head>
+
+<body>
+
+  <div class="content">
+
+    <div class="logo">darii</div>
+
+    <div class="message">
+      Готовим для вас небольшую инструкцию ❤️
+    </div>
+
+    <div class="loader"></div>
+
+    <div class="footer">
+      darii — твоя инструкция
+    </div>
+
+    <div class="manual">
+      Если переход не произошёл,
+      <a href="ins.html">нажмите здесь</a>.
+    </div>
+
+  </div>
+
+</body>
 </html>

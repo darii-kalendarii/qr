@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>darii — инструкция по сборке</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 12px;
+      background: linear-gradient(135deg, #ff5ecd, #9b00ff);
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: white;
+      margin: 8px 0 0;
+      text-align: center;
+    }
+
+    .text-block {
+      color: white;
+      font-size: 16px;
+      line-height: 1.5;
+      text-align: center;
+      margin: 0;
+    }
+
+    .section-title {
+      color: white;
+      font-size: 19px;
+      font-weight: 650;
+      text-align: center;
+      margin: 12px 0 0;
+    }
+
+    img,
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.22);
+      background: #000;
+    }
+
+    video {
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+    }
+
+    .instruction-image {
+      object-fit: contain;
+      background: white;
+    }
+
+    footer {
+      color: white;
+      font-size: 14px;
+      opacity: 0.9;
+      margin-top: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <h1>Спасибо, что выбрали darii! ❤️</h1>
+
+    <p class="text-block">
+      Мы немного обновили конструкцию подставки календаря,
+      поэтому подготовили небольшую инструкцию по её сборке.
+    </p>
+
+    <p class="text-block">
+      Вы можете посмотреть видео или воспользоваться
+      пошаговой фотоинструкцией.
+    </p>
+
+    <h2 class="section-title">
+      Видеоинструкция по сборке
+    </h2>
+
+    <video controls playsinline preload="metadata">
+      <source src="v.mp4" type="video/mp4">
+      Ваш браузер не поддерживает видео.
+    </video>
+
+    <h2 class="section-title">
+      Фотоинструкция по сборке
+    </h2>
+
+    <img
+      class="instruction-image"
+      src="p.jpg"
+      alt="Пошаговая инструкция по сборке подставки календаря"
+      loading="lazy"
+    >
+
+    <footer>
+      darii — твоя инструкция
+    </footer>
+
+  </main>
+
+</body>
+</html>
